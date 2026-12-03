@@ -1,0 +1,5 @@
+{
+    "name": "kabinethq/kabinethq",
+    "description": "Placeholder that reserves the kabinethq vendor on Packagist. Use kabinet/* packages.",
+    "type": "library"
+}
